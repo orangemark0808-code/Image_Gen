@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'ohana-studio-';
-const CACHE_NAME = CACHE_PREFIX + '2026-11-20-05';
+const CACHE_NAME = CACHE_PREFIX + '2026-11-24-01';
 
 // キャッシュする統合UI本体のアセット
 const ASSETS = [
